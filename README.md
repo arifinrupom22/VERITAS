@@ -385,7 +385,7 @@ No deployment has been performed and no platform config files are committed. To 
 
 1. **Neon:** create a project, copy the pooled `DATABASE_URL`, and use the same `CONNECTION_ENCRYPTION_KEY` as your local data (required when `ENVIRONMENT=production`).
 2. **API (Render, Railway or Fly.io):** use `apps/api` as the root, Python 3.12, start `uvicorn app.main:app --host 0.0.0.0 --port $PORT`. Set `DATABASE_URL`, `CONNECTION_ENCRYPTION_KEY`, `ENVIRONMENT=production` and `CORS_ORIGINS=https://<your-web-domain>`.
-3. **Web (Vercel):** use `apps/web` as the root with build `npm run build`. Set `NEXT_PUBLIC_API_BASE_URL=https://<your-api-domain>`, the Clerk keys, the sign-in/up URLs and both fallback redirect URLs to `/dashboard`.
+3. **Web (Vercel or Render):** use `apps/web` as the root with build `npm run build`, or use the repository root with build `npm install && npm run build` and start `npm run start`. Set `NEXT_PUBLIC_API_BASE_URL=https://<your-api-domain>`, the Clerk keys, the sign-in/up URLs and both fallback redirect URLs to `/dashboard`.
 4. **Clerk:** create production keys and add your deployed web domain in the Clerk Dashboard.
 5. Update the [Live demo](#live-demo) table with the public URLs.
 
