@@ -1,0 +1,25 @@
+{
+  "name": "veritas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VERITAS — AI Testing, Diagnosis and Improvement Platform",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @veritas/web",
+    "build": "npm run build --workspace @veritas/web",
+    "start": "npm run start --workspace @veritas/web",
+    "lint": "npm run lint --workspace @veritas/web",
+    "typecheck": "npm run typecheck --workspace @veritas/web",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.7.1"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
