@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="#live-demo"><img src="https://img.shields.io/badge/web%20app-local%20dev-B23A22" alt="Web app: local dev" /></a>
+  <a href="https://veritas-lk79.onrender.com/"><img src="https://img.shields.io/badge/live%20demo-VERITAS-B23A22" alt="VERITAS live demo" /></a>
   <img src="https://img.shields.io/badge/API-healthy-1F7A4A" alt="API: healthy" />
   <img src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white" alt="Next.js 16" />
   <img src="https://img.shields.io/badge/node-%E2%89%A520.9-1F5E54?logo=nodedotjs&logoColor=white" alt="Node.js 20.9 or newer" />
@@ -27,15 +27,13 @@
 
 ---
 
-## Live demo
+## Links
 
-> **Status: local build — not deployed yet.** Run both servers with the [Quick start](#quick-start) steps below. A public URL will be added here when it is deployed.
-
-| What | URL |
+| Resource | URL |
 | --- | --- |
-| Web app (local) | <http://127.0.0.1:3000> |
-| API health | <http://127.0.0.1:8000/api/v1/health> |
-| API reference (Swagger) | <http://127.0.0.1:8000/docs> |
+| Live application | <https://veritas-lk79.onrender.com/> |
+| API | <https://veritas-api-0kp0.onrender.com/> |
+| GitHub repository | <https://github.com/arifinrupom22/VERITAS> |
 
 Sign in or create an account at `/sign-in` or `/sign-up` (Clerk), then open `/dashboard`. No provider API key is needed to try the full loop: the **Sandbox model** connection uses a clearly labelled simulated assistant and sends no network request.
 
@@ -67,7 +65,7 @@ Working end to end today:
 - **Verified improvement**: apply one fix or all fixes, re-run the same suite and compare the score with the previous run.
 - **Dashboard**: runs, average score, pass rate, failed checks, trend, category scores, recent runs and open issues are computed only from recorded runs. With zero runs it shows an empty state.
 
-Not built yet: custom test suites and file import, LLM-as-judge and RAG retrieval grading, background jobs, billing, email, notifications backend and shared team workspaces. See [Limitations & roadmap](#limitations--roadmap) and [`HACKATHON.md`](HACKATHON.md) for the GenHacks submission kit and demo script.
+Video and voice features use Claude. VERITAS itself does not use one fixed AI model for evaluation: it connects to configured external AI apps (including OpenAI, Gemini, OpenAI-compatible APIs and custom REST endpoints), while its built-in Core Suite checks are deterministic and do not use an LLM judge. Not built yet: custom test suites and file import, LLM-as-judge and RAG retrieval grading, background jobs, billing, email, notifications backend and shared team workspaces. See [Limitations & roadmap](#limitations--roadmap) and [`HACKATHON.md`](HACKATHON.md) for the GenHacks submission kit and demo script.
 
 ### Honest by design
 
